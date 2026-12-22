@@ -1,0 +1,18 @@
+{
+    "id": "mod-bisect",
+    "name": "Mod Bisect",
+    "author": "X_olli",
+    "version": "1.0.0",
+    "description": "Finds the mod or plugin that crashes your server, on its own. It turns half of the mods off, restarts, watches the console and repeats until only the culprit is left. Works with Minecraft mods and plugins, BepInEx, uMod and any mod folder.",
+    "category": "plugin",
+    "url": "https://github.com/olligatorugef/pelican_mod_bisect",
+    "update_url": "https://pelican.dev/plugins/mod-bisect/update.json",
+    "namespace": "Xolli\\ModBisect",
+    "class": "ModBisectPlugin",
+    "panels": [
+        "server"
+    ],
+    "panel_version": "^1.0.0",
+    "api_version": 1,
+    "composer_packages": null
+}

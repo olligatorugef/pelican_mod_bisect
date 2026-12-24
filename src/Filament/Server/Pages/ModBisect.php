@@ -10,6 +10,7 @@ use Filament\Facades\Filament;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
 use Throwable;
+use Xolli\ModBisect\Support\Permissions;
 use Xolli\ModBisect\Models\BisectRun;
 use Xolli\ModBisect\Services\RunEngine;
 use Xolli\ModBisect\Support\Bisector;
@@ -65,7 +66,8 @@ class ModBisect extends Page
 
         return static::canAccessWhenNotInConflict()
             && $server instanceof Server
-            && user()?->can(SubuserPermission::FileRead, $server);
+            && user() !== null
+            && Permissions::canView(user(), $server);
     }
 
     public static function getNavigationLabel(): string
@@ -179,6 +181,7 @@ class ModBisect extends Page
     public function disableCulprits(): void
     {
         $this->authorizeManage();
+        abort_unless($this->canDisable(), 403);
 
         $run = $this->run();
 
@@ -235,11 +238,12 @@ class ModBisect extends Page
         $server = $this->getServer();
         $user = user();
 
-        return $user !== null
-            && $user->can(SubuserPermission::FileUpdate, $server)
-            && $user->can(SubuserPermission::FileCreate, $server)
-            && $user->can(SubuserPermission::ControlStart, $server)
-            && $user->can(SubuserPermission::ControlStop, $server);
+        return $user !== null && Permissions::canRun($user, $server);
+    }
+
+    public function canDisable(): bool
+    {
+        return user() !== null && Permissions::canDisable(user(), $this->getServer());
     }
 
     public function canBackup(): bool

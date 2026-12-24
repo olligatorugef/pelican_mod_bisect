@@ -33,6 +33,18 @@ Your modded server crashes at startup and you have 150 mods. The usual answer is
 
 <p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/running.png" width="820" alt="A hunt in progress"></p>
 
+## Permissions and Pelican MCP
+
+The plugin adds its own subuser permissions in **Server → Users**, on top of the panel's file and power permissions. Server owners and admins always have them.
+
+| Permission | Allows | Also needs |
+| --- | --- | --- |
+| `mod-bisect.view` | Open Mod Bisect, follow hunts and results | File: read |
+| `mod-bisect.run` | Start, answer and stop hunts | File: update and create, Control: start and stop |
+| `mod-bisect.disable` | Move the culprits into a disabled folder | `mod-bisect.run` |
+
+With the [Pelican MCP](https://github.com/olligatorugef/pelican_mcp) plugin installed, AI assistants also get `bisect_status` (scope `files:read`), and `bisect_scan`, `bisect_start`, `bisect_answer`, `bisect_stop` (scope `files:write`), with the same permissions.
+
 ## Install
 
 From the Pelican Hub, or by hand on the panel server:

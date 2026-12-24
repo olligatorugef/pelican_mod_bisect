@@ -33,6 +33,18 @@ Votre serveur moddé plante au démarrage et vous avez 150 mods. D'habitude, on 
 
 <p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/running.fr.png" width="820" alt="Une recherche en cours"></p>
 
+## Permissions et Pelican MCP
+
+Le plugin ajoute ses propres permissions de sous-utilisateur dans **Serveur → Utilisateurs**, en plus des permissions fichiers et alimentation du panel. Le propriétaire du serveur et les admins les ont toujours.
+
+| Permission | Permet | Demande aussi |
+| --- | --- | --- |
+| `mod-bisect.view` | Ouvrir Mod Bisect, suivre les recherches et résultats | Fichier : lire |
+| `mod-bisect.run` | Lancer, répondre et arrêter les recherches | Fichier : modifier et créer, Contrôle : démarrer et arrêter |
+| `mod-bisect.disable` | Déplacer les coupables dans un dossier désactivé | `mod-bisect.run` |
+
+Avec le plugin [Pelican MCP](https://github.com/olligatorugef/pelican_mcp), les assistants IA reçoivent aussi `bisect_status` (scope `files:read`), et `bisect_scan`, `bisect_start`, `bisect_answer`, `bisect_stop` (scope `files:write`), avec les mêmes permissions.
+
 ## Installation
 
 Depuis le Hub Pelican, ou à la main sur le serveur du panel :

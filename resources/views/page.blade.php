@@ -343,7 +343,7 @@
                             <p class="mb-muted">{{ $t('result.found_text', ['tests' => count($run->tests), 'minutes' => max(1, (int) round(($run->finished_at?->diffInSeconds($run->started_at, true) ?? 0) / 60))]) }}</p>
                         </div>
                         <div class="mb-row">
-                            @if ($canManage && !($run->current['culprits_disabled'] ?? false))
+                            @if ($canManage && $this->canDisable() && !($run->current['culprits_disabled'] ?? false))
                                 <x-filament::button color="danger" icon="tabler-plug-off" wire:click="disableCulprits" wire:confirm="{{ $t('result.disable_confirm', ['folder' => $run->settings['folder'] . '-disabled']) }}">{{ trans_choice('mod-bisect::strings.result.disable', count($run->culprits ?? [])) }}</x-filament::button>
                             @endif
                             @if ($canManage)

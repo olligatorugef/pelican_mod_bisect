@@ -16,7 +16,7 @@ final class ModBisectTools extends ToolGroup
 {
     public function tools(): array
     {
-        $server = ['server' => self::serverProp()];
+        $server = self::serverProp();
 
         return [
             $this->tool('bisect_status', 'Mod hunt status', 'State of the latest mod hunt on a server: status, progress, the culprits found, the question waiting for an answer, and the last log lines.',

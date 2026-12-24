@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.png" width="96" alt="Mod Bisect"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/icon.png" width="96" alt="Mod Bisect"></p>
 
 <h1 align="center">Mod Bisect pour Pelican Panel</h1>
 
@@ -6,13 +6,13 @@
 Il désactive la moitié des mods, redémarre le serveur, surveille la console, et recommence jusqu'à isoler le coupable.</p>
 
 <p align="center">
-  <a href="README.md">English</a> ·
+  <a href="https://github.com/olligatorugef/pelican_mod_bisect/blob/main/README.md">English</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#fonctionnement">Fonctionnement</a> ·
   <a href="#jeux">Jeux</a>
 </p>
 
-<p align="center"><img src="docs/result.fr.png" width="820" alt="Un coupable trouvé par Mod Bisect"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/result.fr.png" width="820" alt="Un coupable trouvé par Mod Bisect"></p>
 
 ---
 
@@ -31,7 +31,7 @@ Votre serveur moddé plante au démarrage et vous avez 150 mods. D'habitude, on 
 - **Respecte les permissions** : les sous-utilisateurs doivent pouvoir démarrer et arrêter le serveur, et créer et modifier des fichiers. Les autres voient seulement les résultats.
 - Français et anglais.
 
-<p align="center"><img src="docs/running.fr.png" width="820" alt="Une recherche en cours"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/running.fr.png" width="820" alt="Une recherche en cours"></p>
 
 ## Installation
 

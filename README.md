@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.png" width="96" alt="Mod Bisect"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/icon.png" width="96" alt="Mod Bisect"></p>
 
 <h1 align="center">Mod Bisect for Pelican Panel</h1>
 
@@ -6,13 +6,13 @@
 It turns half of the mods off, restarts the server, watches the console, and repeats until only the culprit is left.</p>
 
 <p align="center">
-  <a href="README.fr.md">Français</a> ·
+  <a href="https://github.com/olligatorugef/pelican_mod_bisect/blob/main/README.fr.md">Français</a> ·
   <a href="#install">Install</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#games">Games</a>
 </p>
 
-<p align="center"><img src="docs/result.png" width="820" alt="A culprit found by Mod Bisect"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/result.png" width="820" alt="A culprit found by Mod Bisect"></p>
 
 ---
 
@@ -31,7 +31,7 @@ Your modded server crashes at startup and you have 150 mods. The usual answer is
 - **Respects permissions**: subusers need the permissions to start and stop the server and to create and change files. Others can only see the results.
 - English and French.
 
-<p align="center"><img src="docs/running.png" width="820" alt="A hunt in progress"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/olligatorugef/pelican_mod_bisect/main/docs/running.png" width="820" alt="A hunt in progress"></p>
 
 ## Install
 
